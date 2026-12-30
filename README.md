@@ -8,7 +8,7 @@ This repository contains **APK downloads only**. The source code is private.
 
 Go to the [latest release](https://github.com/mohdshajid-devgen/wraith-releases/releases/latest) and download `Wraith-0.4.4.apk`.
 
-Direct download: https://github.com/mohdshajid-devgen/wraith-releases/releases/download/v0.4.6/Wraith-0.4.6.apk
+Direct download: https://github.com/mohdshajid-devgen/wraith-releases/releases/download/v0.4.7/Wraith-0.4.7.apk
 
 ## Install
 
