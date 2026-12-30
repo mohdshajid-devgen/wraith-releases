@@ -1,6 +1,6 @@
 # Wraith
 
-**Wraith is an Android AI agent that operates your phone for you.** Give it a voice or text command and it opens apps, taps, types, scrolls and long-presses through Android Accessibility - for example, "open WhatsApp and send hello to Myself".
+**Wraith is an Android AI agent that operates your phone for you.** Give it a voice or text command and it opens apps, taps, types, scrolls and long-presses through Android Accessibility - for example, "open WhatsApp and send hello to Person Name".
 
 This repository contains **APK downloads only**. The source code is private.
 
